@@ -33,7 +33,7 @@ Method GetSensors() As %Status
         do ..SetSensorLabels("nb",nb,.Labels)
       }
     }   
-    do ..SetSensor("nb_messages_24h",..nbMessages("de HL7 ADT IHE PAM FR - TCP",24))
+    do ..SetSensor("nb_messages_24h",..nbMessages("HS.FHIRServer.Interop.Service",24))
     do ..SetSensor("nb_alerts",..alerts("FTP"),"FTP")
     do ..SetSensor("nb_alerts",..alerts("error"),"error")
     do ..SetSensor("nb_alerts",..alerts("SFT"),"SFT")

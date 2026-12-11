@@ -16,14 +16,15 @@
       "host": "localhost",
       "active": true,
       "links": {
-        "FHIR validator": "http://${host}:1234/validator",
+        "chu-toulouse":"http://www.chu-toulouse.fr/",
+        "FHIR validator": "http://${host}:1234/validator/",
         "Patient List TRAINING": "http://${host}:${port}/fhir/portal/patientlist.html",
         "Patient List PROD 1": "http://${host}:18880/iris-prod-1/fhir/portal/patientlist.html",
         "Patient List PROD 2": "http://${host}:18880/iris-prod-2/fhir/portal/patientlist.html",
         "IRIS ADMIN DEV": "http://${host}:${port}/csp/sys/%25CSP.Portal.Home.zen",
         "IRIS SQL DEV": "http://${host}:${port}/csp/sys/exp/%25CSP.UI.Portal.SQL.Home.zen?$NAMESPACE=USER",
         "IRIS Production TRAINING": "http://${host}:${port}/csp/irisapp/EnsPortal.ProductionConfig.zen?PRODUCTION=dc.Python.Production",
-        "Notebook": "http://${host}:8889",
+        "Notebook": "http://${host}:18889",
         "IRIS ADMIN PROD 1": "http://${host}:18880/iris-prod-1/csp/sys/%25CSP.Portal.Home.zen",
         "IRIS SQL PROD 1": "http://${host}:18880/iris-prod-1/csp/sys/exp/%25CSP.UI.Portal.SQL.Home.zen?$NAMESPACE=IRISAPP",
         "IRIS Production PROD 1": "http://${host}:18880/iris-prod-1/csp/irisapp/EnsPortal.ProductionConfig.zen?PRODUCTION=dc.Python.Production",
@@ -58,6 +59,7 @@
     "[python]": {
       "editor.defaultFormatter": "ms-python.autopep8"
     },
+    "claudeCode.preferredLocation": "panel",
     "python.formatting.provider": "none",
     "python.testing.pytestArgs": [
       "src"
